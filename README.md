@@ -103,7 +103,7 @@ design, evaluation and observability**.
 
 ## 🤝 Let's Connect
 
-* 💼 LinkedIn: [@Krishna B](https://www.linkedin.com/in/krishna-b-b41366244/)
+* 💼 LinkedIn: [Gopi Krishna Belamkonda](https://www.linkedin.com/in/krishna-belamkonda/)
 * 🐙 GitHub: [@krishbelam](https://github.com/krishbelam)
 
 ---
