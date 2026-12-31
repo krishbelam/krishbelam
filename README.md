@@ -1,88 +1,111 @@
 # Hi, I'm Gopi Krishna 👋
 
-### Senior Software Engineer · Python Backend · Distributed Systems · Cloud · AI
+### AI Engineer · LLM Agents · RAG · MCP · Production Python Systems
 
-I build **reliable backend systems, distributed services, and developer infrastructure** with a focus on simplicity, scalability, and maintainability.
+I build **AI agents and LLM workflows that are safe to run in production**, with evaluation, human
+approval and guardrails designed in from the start.
 
-Currently exploring the intersection of **AI agents, MCP, cloud-native systems, and backend engineering**.
+I also bring the engineering that AI systems depend on: **distributed jobs, retries and timeouts,
+observability, secure integration and Kubernetes**.
 
 ---
 
 ## 🚀 What I Work With
 
-**Languages & Backend**
+**LLM Engineering**
 
-`Python` · `FastAPI` · `Django` · `Flask` · `REST APIs`
+`AI Agents` · `Agentic Workflows` · `RAG` · `Hybrid Search` · `Embeddings` · `Tool Calling` · `Structured Output` · `Human-in-the-Loop` · `Prompt-Injection Defense` · `LLM Evaluation`
 
-**Distributed Systems**
+**Models & Frameworks**
 
-`RabbitMQ` · `Microservices` · `Event-Driven Architecture` · `Distributed Systems`
+`Anthropic Claude` · `LangGraph` · `LangChain` · `Model Context Protocol (MCP)` · `LiteLLM` · `Amazon Titan Embeddings` · `Google ADK`
+
+**Evaluation & Observability**
+
+`Ragas` · `Langfuse` · `OpenTelemetry` · `Prometheus` · `Grafana`
+
+**Data & Vector Search**
+
+`PostgreSQL` · `pgvector` · `Redis` · `MySQL` · `SQLite`
+
+**Backend**
+
+`Python` · `FastAPI` · `Flask` · `Django REST Framework` · `RabbitMQ` · `pytest`
 
 **Cloud & Infrastructure**
 
-`Docker` · `Kubernetes` · `AWS` · `Helm` · `Jenkins` · `CI/CD`
-
-**Databases & Storage**
-
-`MySQL` · `PostgreSQL` · `SQLite` · `Elasticsearch`
-
-**AI & Developer Tools**
-
-`MCP` · `Google ADK` · `AI Agents` · `LLM Integrations`
+`AWS (Bedrock, S3, SSM)` · `Azure` · `Docker` · `Kubernetes` · `Helm` · `Jenkins` · `GitHub Actions`
 
 ---
 
 ## 🔭 Currently Exploring
 
-* 🤖 AI Agents & Agentic AI
-* 🔌 Model Context Protocol (MCP)
-* 🧩 AI + Backend system integration
-* ☁️ Cloud-native architectures
-* ☸️ Kubernetes & platform engineering
-* ⚡ Scalable distributed systems
+* 🤖 Agent architectures: when to use an agent and when to use a fixed workflow
+* 📏 LLM evaluation: held-out test sets, LLM-as-judge, and comparing against non-LLM baselines
+* 🛡️ Guardrails: prompt-injection defense, checking claims in code, approval gates
+* 🔍 Retrieval quality: hybrid search, reranking, chunking for traceable citations
+* 🔌 MCP as a trust boundary between agents and the systems they act on
+* 📡 LLM observability: traces, token cost and quality signals in production
 
 ---
 
 ## 🛠️ Featured Work
 
-### 🔌 MCP Server Patterns
+### ⚖️ [Chargeback Dispute Copilot](https://github.com/krishbelam/chargeback-dispute-copilot)
 
-A practical collection of Python MCP server implementations covering different transports, server patterns, and AI-agent integrations.
+An AI workflow that investigates card disputes, recommends whether to contest or accept, and drafts
+a response with cited evidence. A second person must approve before anything is sent.
 
-**Tech:** Python · MCP · Streamable HTTP · SSE · STDIO · Google ADK
+* The model picks which evidence to read through **7 read-only MCP tools** and **hybrid RAG** (pgvector + full-text search, merged by rank)
+* A **verifier in code** checks every date, amount, reference and citation against the source records
+* **Two-person approval**: the model never sees the submission tool, and the MCP server accepts only a signed token bound to the exact approved letter
+* **64-case evaluation** with a held-out split, prompt-injection cases and a non-LLM baseline, plus 95 automated tests
+
+**Tech:** LangGraph · Claude · MCP · FastAPI · PostgreSQL + pgvector · Redis · Ragas · Langfuse · OpenTelemetry · Docker
+
+### 🔌 [MCP Server Patterns](https://github.com/krishbelam/mcp-server-patterns)
+
+A reference for building MCP servers in Python (SDK v2): five runnable patterns, written guides, and an
+**[interactive guide](https://krishbelam.github.io/mcp-server-patterns/)**.
+
+* stdio vs Streamable HTTP, with Starlette, FastAPI and Uvicorn
+* CORS and transport security
+* Multi-worker scaling with Redis session state
+* A Google ADK agent as an MCP client
+
+**Tech:** Python · MCP · Streamable HTTP · STDIO · FastAPI · Google ADK
+
+### 🧪 Hands-on Labs
+
+* **[litellm-learning-lab](https://github.com/krishbelam/litellm-learning-lab)**: LiteLLM Proxy with local Ollama: model routing, virtual keys, rate limits
+* **[tls-mtls-lab](https://github.com/krishbelam/tls-mtls-lab)**: TLS and mTLS from first principles, with an interactive guide and Python examples
 
 ---
 
 ## 💡 Engineering Interests
 
 ```text
-Backend Engineering
+Production Backend Engineering
        ↓
-Distributed Systems
+Retrieval & Data (RAG, pgvector)
        ↓
-Cloud & Kubernetes
+LLM Agents & Tool Use (LangGraph, MCP)
        ↓
-Developer Infrastructure
+Evaluation & Guardrails
        ↓
-AI Agents + MCP
+Observable, Trustworthy AI in Production
 ```
 
-I enjoy understanding systems from the ground up — from **API design and messaging** to **deployment, observability, and AI-powered workflows**.
-
----
-
-## 📊 GitHub
-
-[![GitHub followers](https://img.shields.io/github/followers/krishbelam?style=flat\&label=Followers)](https://github.com/krishbelam)
-[![GitHub stars](https://img.shields.io/github/stars/krishbelam?style=flat\&label=Stars)](https://github.com/krishbelam)
+I enjoy understanding systems from the ground up, from **API design and retrieval** to **agent
+design, evaluation and observability**.
 
 ---
 
 ## 🤝 Let's Connect
 
-* 💼 LinkedIn — [@Krishna B](https://www.linkedin.com/in/krishna-b-b41366244/)
-* 🐙 GitHub — [@krishbelam](https://github.com/krishbelam)
+* 💼 LinkedIn: [@Krishna B](https://www.linkedin.com/in/krishna-b-b41366244/)
+* 🐙 GitHub: [@krishbelam](https://github.com/krishbelam)
 
 ---
 
-> **Build simple. Scale thoughtfully. Keep learning.**
+> **Build simple. Measure honestly. Keep a human in the loop.**
